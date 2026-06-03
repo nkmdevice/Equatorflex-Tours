@@ -49,7 +49,7 @@ export default function Navbar() {
               className="text-xl sm:text-2xl font-bold tracking-wider"
               style={{ fontFamily: "'Playfair Display', serif", color: "#D4AF37" }}
             >
-              Equatorflex Tours
+             Tali
             </span>
             <span className="text-[9px] sm:text-[10px] tracking-[0.3em] text-white/50 uppercase group-hover:text-white/70 transition-colors">
               Travel & Tourism
@@ -116,7 +116,7 @@ export default function Navbar() {
           >
             <div className="flex items-center justify-between p-6 border-b border-white/10">
               <span style={{ fontFamily: "'Playfair Display', serif", color: "#D4AF37" }} className="text-xl font-bold">
-                Equatorflex Tours
+                Tali
               </span>
               <button onClick={() => setIsOpen(false)} className="text-white/60 hover:text-white">
                 <X size={22} />
